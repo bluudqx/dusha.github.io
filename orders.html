@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заказы — Душа</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span>Ду<span>ша</span></span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="delivery.html">Доставка</a>
+                <a href="about.html">О нас</a>
+                <a href="orders.html" class="active">Заказы</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="cart.html" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== СТРАНИЦА ЗАКАЗОВ ===== -->
+    <section class="section section-white" style="padding-bottom: 20px;">
+        <div class="container">
+            <h2 class="section-title">Мои <span>заказы</span></h2>
+            <p class="section-subtitle">Отслеживайте статус своих заказов</p>
+
+            <!-- Вкладки -->
+            <div class="order-tabs">
+                <button class="tab-btn active" data-tab="active">Активные <span class="tab-count">2</span></button>
+                <button class="tab-btn" data-tab="history">История <span class="tab-count">6</span></button>
+            </div>
+
+            <!-- Активные заказы -->
+            <div id="tab-active" class="tab-content active">
+
+                <!-- ЗАКАЗ 1 -->
+                <div class="order-card">
+                    <div class="order-card-header">
+                        <div>
+                            <span class="order-number">#DS-2026-01</span>
+                            <span class="order-date">26 июня 2026</span>
+                        </div>
+                        <span class="order-status-badge in-progress">В пути</span>
+                    </div>
+                    <div class="order-card-body">
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span class="item-icon">🌹</span>
+                                <div>
+                                    <div class="item-name">Букет «Нежность»</div>
+                                    <div class="item-meta">2 шт × 3 490 ₽</div>
+                                </div>
+                                <span class="item-total">6 980 ₽</span>
+                            </div>
+                        </div>
+                        <div class="order-progress">
+                            <div class="progress-step completed">
+                                <span class="step-icon">✅</span>
+                                <span class="step-label">Собран</span>
+                            </div>
+                            <div class="progress-step active">
+                                <span class="step-icon">🚚</span>
+                                <span class="step-label">В пути</span>
+                            </div>
+                            <div class="progress-step">
+                                <span class="step-icon">📍</span>
+                                <span class="step-label">Доставлен</span>
+                            </div>
+                        </div>
+                        <div class="order-delivery-info">
+                            ⏱️ Ожидаемая доставка: сегодня, 18:30–20:00
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ЗАКАЗ 2 -->
+                <div class="order-card">
+                    <div class="order-card-header">
+                        <div>
+                            <span class="order-number">#DS-2026-02</span>
+                            <span class="order-date">25 июня 2026</span>
+                        </div>
+                        <span class="order-status-badge preparing">Собирается</span>
+                    </div>
+                    <div class="order-card-body">
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span class="item-icon">🌺</span>
+                                <div>
+                                    <div class="item-name">Букет «Страсть»</div>
+                                    <div class="item-meta">1 шт × 4 290 ₽</div>
+                                </div>
+                                <span class="item-total">4 290 ₽</span>
+                            </div>
+                        </div>
+                        <div class="order-progress">
+                            <div class="progress-step active">
+                                <span class="step-icon">💐</span>
+                                <span class="step-label">Собирается</span>
+                            </div>
+                            <div class="progress-step">
+                                <span class="step-icon">🚚</span>
+                                <span class="step-label">В пути</span>
+                            </div>
+                            <div class="progress-step">
+                                <span class="step-icon">📍</span>
+                                <span class="step-label">Доставлен</span>
+                            </div>
+                        </div>
+                        <div class="order-delivery-info">
+                            ⏱️ Ожидаемая доставка: сегодня, 19:30–21:00
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- История заказов -->
+            <div id="tab-history" class="tab-content">
+                <div class="history-grid">
+                    <!-- Заказ 3 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-03</span>
+                            <span class="order-date">20.06.2026</span>
+                            <span class="history-status delivered">✅ Доставлен</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">🌷</span>
+                            <div>
+                                <div class="item-name">Букет «Весенний»</div>
+                                <div class="item-meta">2 990 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Заказ 4 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-04</span>
+                            <span class="order-date">15.06.2026</span>
+                            <span class="history-status delivered">✅ Доставлен</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">🌸</span>
+                            <div>
+                                <div class="item-name">Букет «Сакура»</div>
+                                <div class="item-meta">3 790 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Заказ 5 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-05</span>
+                            <span class="order-date">10.06.2026</span>
+                            <span class="history-status cancelled">❌ Отменён</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">🌿</span>
+                            <div>
+                                <div class="item-name">Композиция «Зелёная»</div>
+                                <div class="item-meta">3 190 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Заказ 6 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-06</span>
+                            <span class="order-date">05.06.2026</span>
+                            <span class="history-status delivered">✅ Доставлен</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">💐</span>
+                            <div>
+                                <div class="item-name">Букет «Классика»</div>
+                                <div class="item-meta">5 290 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Заказ 7 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-07</span>
+                            <span class="order-date">01.06.2026</span>
+                            <span class="history-status delivered">✅ Доставлен</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">🌻</span>
+                            <div>
+                                <div class="item-name">Букет «Солнечный»</div>
+                                <div class="item-meta">2 690 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Заказ 8 -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <span class="order-number">#DS-2026-08</span>
+                            <span class="order-date">28.05.2026</span>
+                            <span class="history-status delivered">✅ Доставлен</span>
+                        </div>
+                        <div class="history-body">
+                            <span class="item-icon">💖</span>
+                            <div>
+                                <div class="item-name">Букет «Любовь»</div>
+                                <div class="item-meta">6 990 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== РАЗДЕЛИТЕЛЬ ===== -->
+    <div class="divider-art">
+        <div class="container">
+            <div class="deco">✦ ✦ ✦</div>
+            <h2>«Цветы — это <span>музыка</span>, которую мы дарим друг другу»</h2>
+            <p>— Виктория, основательница «Душа»</p>
+        </div>
+    </div>
+
+    <!-- ===== ПОМОЩЬ ===== -->
+    <section class="section section-green">
+        <div class="container">
+            <div class="help-grid">
+                <div class="help-card">
+                    <span class="help-icon">📞</span>
+                    <h4>Позвоните нам</h4>
+                    <p>+7 (999) 123-45-67</p>
+                </div>
+                <div class="help-card">
+                    <span class="help-icon">💬</span>
+                    <h4>Напишите в чат</h4>
+                    <p>Ответим за 2 минуты</p>
+                </div>
+                <div class="help-card">
+                    <span class="help-icon">📧</span>
+                    <h4>Отправьте письмо</h4>
+                    <p>info@dusha.ru</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>✦ Душа</h4>
+                    <p>Цветы с любовью и доставкой по городу. Мы вкладываем душу в каждый букет.</p>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <p><a href="catalog.html">Каталог</a></p>
+                    <p><a href="delivery.html">Доставка</a></p>
+                    <p><a href="about.html">О нас</a></p>
+                    <p><a href="orders.html">Заказы</a></p>
+                    <p><a href="contacts.html">Контакты</a></p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p>📞 <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+                    <p>📧 <a href="mailto:info@dusha.ru">info@dusha.ru</a></p>
+                    <p>📍 ул. Цветочная, 15</p>
+                </div>
+                <div>
+                    <h4>Соцсети</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" target="_blank">📸</a>
+                        <a href="https://vk.com" target="_blank">💙</a>
+                        <a href="https://t.me" target="_blank">✈️</a>
+                        <a href="https://wa.me/79991234567" target="_blank">💬</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Магазин цветов «Душа»
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

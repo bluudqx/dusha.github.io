@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — Душа</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span>Ду<span>ша</span></span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html" class="active">Каталог</a>
+                <a href="delivery.html">Доставка</a>
+                <a href="about.html">О нас</a>
+                <a href="orders.html">Заказы</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="cart.html" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== КАТАЛОГ (светлый фон) ===== -->
+    <section class="section section-white">
+        <div class="container">
+            <div class="catalog-wrap">
+                <!-- Фильтры -->
+                <div class="catalog-filters">
+                    <h4>Категории</h4>
+                    <div class="filter-group">
+                        <label class="active">
+                            <input type="checkbox" checked /> Все букеты
+                        </label>
+                        <label>
+                            <input type="checkbox" /> Романтические
+                        </label>
+                        <label>
+                            <input type="checkbox" /> Свадебные
+                        </label>
+                        <label>
+                            <input type="checkbox" /> Поздравительные
+                        </label>
+                        <label>
+                            <input type="checkbox" /> Корзины
+                        </label>
+                        <label>
+                            <input type="checkbox" /> Эконом
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Товары -->
+                <div>
+                    <h2 class="section-title">Наш <span>каталог</span></h2>
+                    <p class="section-subtitle">Выберите букет, который скажет всё за вас</p>
+                    <div class="catalog-grid">
+                        <div class="product-slide">
+                            <div class="thumb">
+                                🌹
+                                <span class="badge">Хит</span>
+                            </div>
+                            <div class="info">
+                                <h4>Нежность</h4>
+                                <div class="desc">Розы, пионы, эвкалипт</div>
+                                <div class="price-row">
+                                    <span class="price">3 490 ₽</span>
+                                    <span class="stars">⭐ 4.9</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Нежность" />
+                                    <input type="hidden" name="price" value="3490" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">🌷</div>
+                            <div class="info">
+                                <h4>Весенний</h4>
+                                <div class="desc">Тюльпаны, ирисы, веточки</div>
+                                <div class="price-row">
+                                    <span class="price">2 990 ₽</span>
+                                    <span class="stars">⭐ 4.8</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Весенний" />
+                                    <input type="hidden" name="price" value="2990" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">
+                                🌺
+                                <span class="badge">Хит</span>
+                            </div>
+                            <div class="info">
+                                <h4>Страсть</h4>
+                                <div class="desc">Красные розы, орхидеи</div>
+                                <div class="price-row">
+                                    <span class="price">4 290 ₽</span>
+                                    <span class="stars">⭐ 5.0</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Страсть" />
+                                    <input type="hidden" name="price" value="4290" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">🌸</div>
+                            <div class="info">
+                                <h4>Сакура</h4>
+                                <div class="desc">Сакура, хризантемы, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">3 790 ₽</span>
+                                    <span class="stars">⭐ 4.7</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Сакура" />
+                                    <input type="hidden" name="price" value="3790" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">🌻</div>
+                            <div class="info">
+                                <h4>Солнечный</h4>
+                                <div class="desc">Подсолнухи, ромашки, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">2 690 ₽</span>
+                                    <span class="stars">⭐ 4.6</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Солнечный" />
+                                    <input type="hidden" name="price" value="2690" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">🌿</div>
+                            <div class="info">
+                                <h4>Зелёная</h4>
+                                <div class="desc">Эвкалипт, папоротник, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">3 190 ₽</span>
+                                    <span class="stars">⭐ 4.8</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Зелёная" />
+                                    <input type="hidden" name="price" value="3190" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">💐</div>
+                            <div class="info">
+                                <h4>Классика</h4>
+                                <div class="desc">Розы, лилии, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">5 290 ₽</span>
+                                    <span class="stars">⭐ 4.9</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Классика" />
+                                    <input type="hidden" name="price" value="5290" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">🌼</div>
+                            <div class="info">
+                                <h4>Полевой</h4>
+                                <div class="desc">Ромашки, васильки, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">2 490 ₽</span>
+                                    <span class="stars">⭐ 4.5</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Полевой" />
+                                    <input type="hidden" name="price" value="2490" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="product-slide">
+                            <div class="thumb">💖</div>
+                            <div class="info">
+                                <h4>Любовь</h4>
+                                <div class="desc">Розы, орхидеи, зелень</div>
+                                <div class="price-row">
+                                    <span class="price">6 990 ₽</span>
+                                    <span class="stars">⭐ 5.0</span>
+                                </div>
+                                <form class="cart-form" action="cart.html" method="GET">
+                                    <input type="number" name="quantity" value="1" min="1" max="10" />
+                                    <input type="hidden" name="product" value="Любовь" />
+                                    <input type="hidden" name="price" value="6990" />
+                                    <button type="submit" class="btn btn-small btn-cart">В корзину</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>✦ Душа</h4>
+                    <p>Цветы с любовью и доставкой по городу.</p>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <p><a href="catalog.html">Каталог</a></p>
+                    <p><a href="delivery.html">Доставка</a></p>
+                    <p><a href="about.html">О нас</a></p>
+                    <p><a href="orders.html">Заказы</a></p>
+                    <p><a href="contacts.html">Контакты</a></p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p>📞 <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+                    <p>📧 <a href="mailto:info@dusha.ru">info@dusha.ru</a></p>
+                    <p>📍 ул. Цветочная, 15</p>
+                </div>
+                <div>
+                    <h4>Соцсети</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" target="_blank">📸</a>
+                        <a href="https://vk.com" target="_blank">💙</a>
+                        <a href="https://t.me" target="_blank">✈️</a>
+                        <a href="https://wa.me/79991234567" target="_blank">💬</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Магазин цветов «Душа»
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
